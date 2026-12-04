@@ -33,10 +33,16 @@ Base Plate:
 
 Create a new sketch on the XY plane and lay out the base profile using the key horizontal and vertical dimensions and extrude the base
 
+<img width="631" height="631" alt="Screenshot 2026-12-04 115716" src="https://github.com/user-attachments/assets/21ccd4da-6af9-47bd-bcb9-09c0aaade25b" />
+
+
 Gear Linkage:
 
 Sketch and extrude the paired gears and pivot hubs using the radii and hole diameters of 15mm and 4mm
 Model the connecting links and pivot holes with diameter of 6mm and radius 5mm
+
+<img width="576" height="508" alt="Screenshot 2026-12-04 115747" src="https://github.com/user-attachments/assets/405151d2-8cd2-47b6-aa85-0e726957a858" />
+
 
 ### STEP 3: 
 We place the base model onto the X-Y plane. Use Insert then go to Insert Derive to bring in the Base, Gear Linkage, Linkage / Secondary Linkage, and Finger components to assemble.
@@ -46,7 +52,11 @@ Then we align the imported, Gear linkage model, in its respective slot of the ba
 For aligning the component onto the base, we use the align option, available in Modify>Align.
 For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
 
+<img width="425" height="677" alt="Screenshot 2026-12-04 115932" src="https://github.com/user-attachments/assets/03c4fc9d-1330-44dc-85e2-ec2a405d70ac" />
+
+
 ### STEP 5: 
+Apply Joints . Use Modify -Align to mate each component to its corresponding slot .
 We follow the same steps for aligning the components onto their respective      slots on the base component.
 
 ### Note: 
@@ -70,6 +80,12 @@ If the components do not fit properly into the slots, it can be moved into the s
 ![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
 
 ## OUTPUT:
+
+<img width="980" height="626" alt="Screenshot 2026-12-04 115656" src="https://github.com/user-attachments/assets/f91b5cca-4d51-4b64-9f05-84caa76adeda" />
+
+<img width="937" height="660" alt="Screenshot 2026-12-04 120649" src="https://github.com/user-attachments/assets/bd7c3093-8f66-4123-a8f8-ab463dfe695f" />
+
+
 
 ## RESULT:
 Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
