@@ -26,13 +26,20 @@ Select the objects to modify then specify the distance or angle. Use set pivot t
 
 ## PROCEDURE:
 ### STEP 1: 
- Identifying the given model.
+ Identifying the given model. select create sketch and choose the top plane 
 
 ### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+Base Plate:
+
+Create a new sketch on the XY plane and lay out the base profile using the key horizontal and vertical dimensions and extrude the base
+
+Gear Linkage:
+
+Sketch and extrude the paired gears and pivot hubs using the radii and hole diameters of 15mm and 4mm
+Model the connecting links and pivot holes with diameter of 6mm and radius 5mm
 
 ### STEP 3: 
-We place the base model onto the X-Y plane.
+We place the base model onto the X-Y plane. Use Insert then go to Insert Derive to bring in the Base, Gear Linkage, Linkage / Secondary Linkage, and Finger components to assemble.
 
 ### STEP 4: Aligning the components
 Then we align the imported, Gear linkage model, in its respective slot of the base.
